@@ -1,0 +1,39 @@
+{
+  "import": {
+    "supported_format": ["fbx", "glb"]
+  },
+  "shader": {
+    "standard_shader_name": "standard.gdshader"
+  },
+  "naming": {
+    "valid_prefixes": ["SM", "SKM"],
+    "mesh_prefixes": {
+      "static": "SM_",
+      "skinned": "SKM_"
+    },
+    "material_prefix": "M_",
+    "skeleton_prefix": "SK_",
+    "animation_library_prefix": "ANIM_Shared",
+    "animation_library_suffix": "Lib"
+  },
+  "textures": {
+    "valid_formats": [".png", ".tga"],
+    "prefix": "T_",
+    "patterns": {
+      "albedo_texture": "_D",
+      "normal_texture": "_N",
+      "emissive_texture": "_E"
+    }
+  },
+  "attributes": {
+    "valid_types": ["Type", "Color", "Set"]
+  },
+  "directories": {
+    "mesh": "Mesh",
+    "materials": "Materials",
+    "textures": "Textures",
+    "animation": "Animation",
+    "animation_library": "AnimationLibrary",
+    "skeleton": "Skeleton"
+  }
+}
